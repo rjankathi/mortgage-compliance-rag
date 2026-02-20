@@ -31,6 +31,12 @@ User Question
 └─────────────────────────────────────┘
 ```
 
+## Demo
+
+![Demo UI](docs/demo-ui.png)
+
+![Demo Answer](docs/demo-answer.png)
+
 ## What it does
 
 - **Document ingestion** — loads mortgage regulation docs, splits into chunks with overlap to preserve context
