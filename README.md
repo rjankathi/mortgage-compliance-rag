@@ -1,29 +1,6 @@
 # Mortgage Compliance RAG System
 
-A production-style RAG (Retrieval-Augmented Generation) pipeline for mortgage compliance Q&A. Ask questions about TRID, RESPA, ECOA, and HMDA regulations and get AI-generated answers with source citations.
-
-## What I Built
-
-- **PDF/Document ingestion** with recursive text chunking
-- **Vector embeddings** stored in ChromaDB
-- **Hybrid retrieval** combining dense vector search + BM25 keyword search via Reciprocal Rank Fusion
-- **RAG chain** with Gemini LLM that generates answers grounded in source documents
-- **Source citations** — every answer references the specific regulation
-- **FastAPI** REST endpoint for programmatic access
-- **Streamlit** demo UI for interactive Q&A
-
-## Tech Stack
-
-| Component | Technology |
-|-----------|-----------|
-| Language | Python 3.12 |
-| Framework | LangChain |
-| LLM | Google Gemini 2.0 Flash (free) |
-| Embeddings | Google text-embedding-004 (free) |
-| Vector Store | ChromaDB |
-| Keyword Search | BM25 (rank_bm25) |
-| API | FastAPI |
-| UI | Streamlit |
+RAG pipeline for mortgage regulation Q&A. Answers questions about TRID, RESPA, ECOA, and HMDA with source citations grounded in actual regulation text.
 
 ## Architecture
 
@@ -34,11 +11,10 @@ User Question
 ┌─────────────────────────────────────┐
 │          HYBRID RETRIEVER           │
 │  ┌──────────┐    ┌──────────────┐   │
-│  │  Vector   │    │    BM25      │   │
-│  │  Search   │    │   Keyword    │   │
-│  │ (ChromaDB)│    │   Search     │   │
+│  │  FAISS   │    │    BM25      │   │
+│  │  Vector  │    │   Keyword    │   │
+│  │  Search  │    │   Search     │   │
 │  └────┬─────┘    └──────┬───────┘   │
-│       │                 │           │
 │       └──────┬──────────┘           │
 │              ▼                      │
 │    Reciprocal Rank Fusion           │
@@ -55,37 +31,60 @@ User Question
 └─────────────────────────────────────┘
 ```
 
+## What it does
+
+- **Document ingestion** — loads mortgage regulation docs, splits into chunks with overlap to preserve context
+- **Vector embeddings** — FAISS index for semantic similarity search
+- **Hybrid retrieval** — combines vector search (meaning) + BM25 (keywords) via Reciprocal Rank Fusion
+- **RAG chain** — Gemini LLM generates grounded answers with source citations
+- **FastAPI** REST endpoint + **Streamlit** demo UI
+
+## Tech Stack
+
+| Component | Technology |
+|-----------|-----------|
+| Framework | LangChain |
+| LLM | Google Gemini 2.5 Flash Lite |
+| Embeddings | Google gemini-embedding-001 |
+| Vector Store | FAISS |
+| Keyword Search | BM25 (rank_bm25) |
+| API | FastAPI |
+| UI | Streamlit |
+
 ## Quick Start
 
 ```bash
-# 1. Install dependencies
 pip install -r requirements.txt
 
-# 2. Get your free Gemini API key
-#    Go to: https://aistudio.google.com/apikey
-#    Copy the key
-
-# 3. Create .env file
+# Add your Gemini API key
 cp .env.example .env
-# Edit .env and paste your GOOGLE_API_KEY
+# Edit .env with your GOOGLE_API_KEY from https://aistudio.google.com/apikey
 
-# 4. Run the Streamlit demo
+# Run the Streamlit demo
 streamlit run src/app.py
 
-# OR run the FastAPI server
+# Or run the API server
 uvicorn src.api:app --reload
-# Then visit http://localhost:8000/docs for Swagger UI
+# Swagger docs at http://localhost:8000/docs
 ```
 
-## Key Concepts Learned
+## Project Structure
 
-- **Chunking strategies**: recursive text splitting preserves paragraph boundaries
-- **Embeddings**: converting text to vectors for semantic similarity search
-- **Vector databases**: ChromaDB for storing and querying embeddings
-- **Hybrid retrieval**: combining vector (semantic) + BM25 (keyword) for better precision
-- **Reciprocal Rank Fusion**: merging ranked results from multiple retrievers
-- **RAG prompting**: grounding LLM responses in retrieved context with citation enforcement
-- **Structured output**: using JSON schemas for parseable AI responses
+```
+01-mortgage-rag/
+├── src/
+│   ├── config.py       # Central configuration
+│   ├── ingest.py       # Document loading & chunking
+│   ├── embeddings.py   # Embedding generation & FAISS storage
+│   ├── retriever.py    # Hybrid retrieval (vector + BM25 + RRF)
+│   ├── chain.py        # RAG chain with source citations
+│   ├── api.py          # FastAPI endpoints
+│   └── app.py          # Streamlit UI
+├── data/               # Mortgage regulation documents
+├── tests/
+│   └── test_retriever.py
+└── requirements.txt
+```
 
 ## Sample Questions
 
@@ -94,34 +93,3 @@ uvicorn src.api:app --reload
 - "Can AI be used in credit decisions under ECOA?"
 - "What data must be reported under HMDA?"
 - "What DTI ratios are required for FHA loans?"
-
-## Project Structure
-
-```
-01-mortgage-rag/
-├── README.md
-├── requirements.txt
-├── .env.example
-├── .gitignore
-├── src/
-│   ├── config.py       # Central configuration
-│   ├── ingest.py       # Document loading & chunking
-│   ├── embeddings.py   # Embedding generation & ChromaDB
-│   ├── retriever.py    # Hybrid retrieval (vector + BM25)
-│   ├── chain.py        # RAG chain with source citations
-│   ├── api.py          # FastAPI endpoints
-│   └── app.py          # Streamlit demo UI
-├── data/               # Mortgage regulation documents
-├── chroma_db/          # ChromaDB persistence (gitignored)
-└── tests/
-    └── test_retriever.py
-```
-
-## Part of My AI Engineering Portfolio
-
-This is Project 1 of 5 in my Gen AI & Agentic AI learning roadmap:
-1. **Mortgage Compliance RAG System** (this project)
-2. Multi-Agent Loan Processor (LangGraph)
-3. LLMOps Dashboard
-4. AI Governance & Safety Layer
-5. Full-Stack AI Lending Assistant
