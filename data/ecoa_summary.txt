@@ -1,0 +1,127 @@
+EQUAL CREDIT OPPORTUNITY ACT (ECOA) SUMMARY
+=============================================
+
+Source: Consumer Financial Protection Bureau (CFPB)
+Regulation: 12 CFR Part 1002 (Regulation B)
+Originally Enacted: 1974
+Amended: 1976 (expanded protected classes)
+
+1. OVERVIEW
+-----------
+The Equal Credit Opportunity Act (ECOA) makes it unlawful for any creditor to discriminate against any applicant in any aspect of a credit transaction on the basis of:
+- Race or color
+- Religion
+- National origin
+- Sex (including sexual orientation and gender identity, as of 2021 CFPB interpretation)
+- Marital status
+- Age (provided the applicant is old enough to enter into a contract)
+- Receipt of income from any public assistance program
+- Good faith exercise of any right under the Consumer Credit Protection Act
+
+ECOA applies to ALL creditors who regularly participate in credit decisions, including:
+- Banks, credit unions, savings associations
+- Mortgage companies
+- Finance companies
+- Retailers
+- Credit card companies
+- Any person who arranges, brokers, or assists in obtaining credit
+
+2. PROHIBITED PRACTICES
+-------------------------
+
+In taking a mortgage application, a creditor CANNOT:
+- Discourage an applicant from applying based on a protected class
+- Ask about an applicant's race, color, religion, or national origin (except for monitoring under HMDA)
+- Ask about marital status in a community property state (except for the terms "married," "unmarried," or "separated")
+- Ask about plans to have children or use birth control
+- Ask about receipt of alimony, child support, or separate maintenance unless the applicant wants it counted as income
+- Consider the race/ethnicity of the neighborhood where the property is located (redlining)
+
+In evaluating a mortgage application, a creditor CANNOT:
+- Use a credit scoring system that considers prohibited factors
+- Consider whether the applicant has a telephone listing in their own name
+- Consider the applicant's likelihood of having children
+- Apply different standards based on the applicant's protected class
+- Use an appraisal that factors in the racial composition of the neighborhood
+
+In setting terms and conditions, a creditor CANNOT:
+- Offer different interest rates based on protected class
+- Require a co-signer based on protected class
+- Impose different fees or closing costs based on protected class
+- Require different documentation based on protected class
+
+3. ADVERSE ACTION REQUIREMENTS
+---------------------------------
+
+When a creditor denies a credit application or takes other adverse action, they must:
+
+Timing:
+- Provide notice of adverse action within 30 days after receiving a completed application
+- Provide notice within 30 days after taking adverse action on an existing account
+- Provide notice within 90 days after making a counteroffer that the applicant does not accept
+
+Content of Adverse Action Notice:
+- A statement of the action taken
+- The name, address, and telephone number of the creditor
+- A statement of the ECOA provisions prohibiting discrimination
+- The name and address of the federal agency that oversees the creditor
+- EITHER: specific reasons for the adverse action OR a disclosure of the applicant's right to request specific reasons within 60 days
+
+Specific Reasons Must Be:
+- Truthful and not generic
+- Related to the actual factors in the credit decision
+- Examples: "insufficient income for the requested loan amount," "length of employment," "delinquent past or present credit obligations"
+
+4. SPECIAL RULES FOR MORTGAGE LENDING
+----------------------------------------
+
+Home Mortgage Disclosure Act (HMDA) Data Collection:
+- Lenders must collect demographic data (race, ethnicity, sex) for mortgage applications
+- This data is collected for monitoring purposes, not for credit decisions
+- Applicants may decline to provide this information; if applied in person, the lender must note the demographic data based on visual observation
+
+Appraisal Requirements:
+- Creditors must provide applicants a copy of all appraisals and valuations developed in connection with the application
+- Must provide promptly upon completion, or at least 3 business days before closing
+- Must provide even if the application is denied or withdrawn
+- Cannot charge for the copy (already included in appraisal fees)
+
+Spousal Signature Rules:
+- A creditor cannot require the signature of an applicant's spouse or other person except in specific circumstances:
+  - When the spouse's income is needed to qualify
+  - When the property is jointly owned and a lien is being placed
+  - When state law requires both spouses to sign
+
+5. ENFORCEMENT AND PENALTIES
+-------------------------------
+
+Individual Lawsuits:
+- Actual damages suffered
+- Punitive damages up to $10,000 in individual actions
+- Court costs and attorney's fees
+
+Class Actions:
+- Actual damages for each class member
+- Punitive damages up to the lesser of $500,000 or 1% of the creditor's net worth
+
+Regulatory Enforcement:
+- CFPB can bring enforcement actions for unfair, deceptive, or abusive practices
+- Can impose civil money penalties up to $1,000,000 per day for knowing violations
+- Can require restitution to affected borrowers
+- Can issue cease and desist orders
+
+Statute of Limitations:
+- Private lawsuits must be filed within 5 years for ECOA violations (2 years for some provisions)
+- No statute of limitations for government enforcement actions
+
+6. AI AND FAIR LENDING CONSIDERATIONS
+----------------------------------------
+
+When using AI/ML models in credit decisions:
+- Models must not use prohibited factors as inputs (even indirectly through proxy variables)
+- "Proxy discrimination" can occur when facially neutral factors (like zip code) correlate with protected classes
+- Creditors must be able to explain the reasons for adverse actions, which creates challenges with "black box" AI models
+- The CFPB has stated that creditors cannot use the complexity of AI models as an excuse for not providing specific adverse action reasons
+- Disparate impact analysis should be conducted regularly on AI models
+- Model documentation and validation should demonstrate fair lending compliance
+- Regular monitoring for disparate treatment and disparate impact is required

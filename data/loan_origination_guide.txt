@@ -1,0 +1,179 @@
+MORTGAGE LOAN ORIGINATION PROCESS GUIDE
+========================================
+
+1. OVERVIEW
+-----------
+Loan origination is the process by which a borrower applies for a new mortgage loan, and a lender processes that application. The process typically takes 30-60 days from application to closing, though this can vary.
+
+The key participants in loan origination are:
+- Borrower (applicant)
+- Loan Officer (originates the loan, works with borrower)
+- Processor (gathers and verifies documentation)
+- Underwriter (evaluates risk and makes approval decision)
+- Closer (prepares closing documents)
+- Settlement Agent (conducts the closing)
+
+2. STAGES OF LOAN ORIGINATION
+-------------------------------
+
+Stage 1: Pre-Qualification / Pre-Approval
+- Borrower provides basic financial information (income, assets, debts)
+- Lender provides an estimate of how much the borrower may qualify for
+- Pre-qualification: informal estimate, no verification
+- Pre-approval: more formal, includes credit check and some verification
+- Pre-approval letter strengthens the borrower's offer on a property
+
+Stage 2: Application (TRID Trigger)
+- Borrower submits a formal loan application (Uniform Residential Loan Application — URLA / Form 1003)
+- Application requires six pieces of information (TRID trigger):
+  1. Borrower name
+  2. Income
+  3. Social Security number
+  4. Property address
+  5. Estimated property value
+  6. Loan amount sought
+- Lender must provide Loan Estimate within 3 business days
+- Lender orders credit report
+
+Stage 3: Processing
+- Loan processor gathers required documentation:
+  - Pay stubs (most recent 30 days)
+  - W-2 forms (past 2 years)
+  - Tax returns (past 2 years)
+  - Bank statements (past 2 months)
+  - Employment verification
+  - Asset verification
+  - Gift letters (if applicable)
+  - Divorce decree / child support documentation (if applicable)
+- Processor orders:
+  - Appraisal (property valuation)
+  - Title search and title insurance commitment
+  - Flood certification
+  - Homeowner's insurance binder
+  - Survey (if required)
+
+Stage 4: Underwriting
+- Underwriter reviews the complete file and evaluates:
+  - Creditworthiness: credit score, credit history, payment patterns
+  - Capacity: income, employment stability, debt-to-income ratio
+  - Collateral: property value (appraisal), property type, condition
+  - Capital: assets, reserves, down payment source
+- Underwriting decisions:
+  - Approved: loan is approved as submitted
+  - Approved with conditions: loan is approved pending additional documentation or requirements
+  - Suspended: insufficient information to make a decision; more documentation needed
+  - Denied: loan does not meet guidelines
+- Common conditions:
+  - Updated pay stubs
+  - Letter of explanation for credit inquiries or derogatory items
+  - Proof of insurance
+  - Proof of funds for closing
+
+Stage 5: Closing Preparation
+- Once "clear to close" is issued:
+  - Closer prepares the Closing Disclosure (CD)
+  - CD must be provided at least 3 business days before closing (TRID requirement)
+  - Borrower reviews CD and compares to Loan Estimate
+  - Any changes may require a new 3-day waiting period
+
+Stage 6: Closing (Consummation)
+- Borrower signs all loan documents
+- Settlement agent disburses funds
+- Title is transferred (for purchase transactions)
+- Mortgage lien is recorded
+- Keys are handed over (for purchase transactions)
+
+Stage 7: Post-Closing
+- Loan documents are reviewed for accuracy
+- Loan is boarded onto the servicer's system
+- First payment is due (typically 30-60 days after closing)
+- HMDA data is reported
+
+3. KEY RATIOS AND GUIDELINES
+-------------------------------
+
+Debt-to-Income Ratio (DTI):
+- Front-end DTI (housing ratio): monthly housing payment / gross monthly income
+  - Conventional: typically ≤ 28%
+  - FHA: typically ≤ 31%
+- Back-end DTI (total debt ratio): total monthly debt payments / gross monthly income
+  - Conventional: typically ≤ 36-43% (up to 50% with compensating factors)
+  - FHA: typically ≤ 43% (up to 50% with compensating factors)
+  - VA: typically ≤ 41%
+
+Loan-to-Value Ratio (LTV):
+- LTV = Loan amount / Appraised value (or purchase price, whichever is less)
+- Conventional: up to 97% LTV (with PMI above 80%)
+- FHA: up to 96.5% LTV
+- VA: up to 100% LTV (no down payment required)
+- USDA: up to 100% LTV
+
+Credit Score Requirements:
+- Conventional: typically 620+ (higher scores get better rates)
+- FHA: 580+ for 3.5% down payment; 500-579 for 10% down payment
+- VA: no official minimum (most lenders require 620+)
+- USDA: typically 640+
+
+4. LOAN TYPES
+---------------
+
+Conventional Loans:
+- Not insured or guaranteed by the government
+- Conforming loans meet Fannie Mae/Freddie Mac guidelines
+- Conforming loan limit: $766,550 (2024) for most areas; higher in high-cost areas
+- Jumbo loans exceed conforming limits
+- Private Mortgage Insurance (PMI) required if LTV > 80%
+
+FHA Loans (Federal Housing Administration):
+- Insured by HUD/FHA
+- Lower credit score and down payment requirements
+- Mortgage Insurance Premium (MIP) required for the life of the loan (for most LTVs)
+- Upfront MIP: 1.75% of loan amount
+- Annual MIP: 0.55% of loan amount (for 30-year loans with LTV > 95%)
+
+VA Loans (Department of Veterans Affairs):
+- Guaranteed by the VA
+- Available to eligible veterans, active-duty service members, and surviving spouses
+- No down payment required
+- No monthly mortgage insurance (VA Funding Fee instead)
+- VA Funding Fee: 1.25% to 3.3% depending on down payment and usage
+
+USDA Loans (U.S. Department of Agriculture):
+- Guaranteed by USDA Rural Development
+- For properties in eligible rural areas
+- Income limits apply
+- No down payment required
+- Guarantee fee: 1% upfront + 0.35% annual
+
+5. AUTOMATED UNDERWRITING SYSTEMS (AUS)
+------------------------------------------
+Most loans are first evaluated by an AUS before manual underwriting:
+
+Desktop Underwriter (DU) — Fannie Mae:
+- Analyzes credit, capacity, collateral, and capital
+- Returns recommendations: Approve/Eligible, Approve/Ineligible, Refer with Caution, Out of Scope
+- Identifies required documentation and conditions
+
+Loan Prospector (LP) / Loan Product Advisor (LPA) — Freddie Mac:
+- Similar to DU but uses Freddie Mac's algorithms
+- Returns: Accept, Caution, Refer
+
+FHA TOTAL Scorecard:
+- Used for FHA loans through DU
+- Returns: Approve/Eligible or Refer
+- Referred loans require full manual underwriting
+
+GUS (Guaranteed Underwriting System) — USDA:
+- Returns: Accept, Refer, Refer with Caution
+
+6. AI OPPORTUNITIES IN LOAN ORIGINATION
+------------------------------------------
+Key areas where AI can improve the origination process:
+- Document classification and data extraction (reducing manual processing)
+- Income calculation automation (complex income sources like self-employment)
+- Automated compliance checking (TRID timing, RESPA requirements)
+- Intelligent condition clearing (matching documents to underwriting conditions)
+- Borrower communication (chatbots for status updates, FAQ)
+- Quality control and post-closing audit
+- Fraud detection (document tampering, identity fraud, occupancy fraud)
+- Predictive analytics (loan default probability, pipeline management)

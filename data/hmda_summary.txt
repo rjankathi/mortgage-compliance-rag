@@ -1,0 +1,133 @@
+HOME MORTGAGE DISCLOSURE ACT (HMDA) SUMMARY
+=============================================
+
+Source: Consumer Financial Protection Bureau (CFPB)
+Regulation: 12 CFR Part 1003 (Regulation C)
+Originally Enacted: 1975
+Major Amendments: 2015 (expanded data points), 2018 (effective date)
+
+1. OVERVIEW
+-----------
+The Home Mortgage Disclosure Act (HMDA) requires certain financial institutions to collect, report, and publicly disclose information about their mortgage lending activity. The purpose is to:
+- Provide the public with information to determine whether financial institutions are serving housing needs
+- Help public officials target public investment to attract private investment
+- Help identify possible discriminatory lending patterns and enforce anti-discrimination laws
+
+2. WHO MUST REPORT
+--------------------
+Depository institutions (banks, credit unions, savings associations) must report if they:
+- Have assets above the reporting threshold ($54 million in 2024)
+- Have a home or branch office in a metropolitan statistical area (MSA)
+- Originated at least one home purchase or refinance loan in the preceding calendar year
+
+Non-depository institutions (mortgage companies) must report if they:
+- Originated at least 25 closed-end mortgage loans in each of the 2 preceding calendar years, OR
+- Originated at least 200 open-end lines of credit in each of the 2 preceding calendar years
+
+3. DATA POINTS COLLECTED
+--------------------------
+HMDA requires collection of approximately 48 data points for each mortgage application, including:
+
+Application Information:
+- Universal Loan Identifier (ULI)
+- Application date and action taken date
+- Loan type (conventional, FHA, VA, USDA)
+- Loan purpose (purchase, refinance, cash-out refinance, home improvement)
+- Preapproval status
+- Construction method (site-built, manufactured)
+- Occupancy type (principal residence, second home, investment)
+
+Property Information:
+- Property address, county, state, census tract
+- Property value
+- Number of units (1-4)
+- Manufactured home details (if applicable)
+
+Loan Information:
+- Loan amount
+- Interest rate
+- Loan term
+- Rate spread (difference between APR and Average Prime Offer Rate)
+- Total loan costs or total points and fees
+- Origination charges
+- Discount points
+- Lender credits
+- Introductory rate period
+- Balloon payment, interest-only payment, negative amortization features
+
+Applicant Demographics:
+- Race and ethnicity (applicant and co-applicant)
+- Sex (applicant and co-applicant)
+- Age (applicant and co-applicant)
+- Income (relied upon in credit decision)
+- Credit score and scoring model used
+- Debt-to-income ratio
+
+Outcome Information:
+- Action taken (originated, approved but not accepted, denied, withdrawn, incomplete, purchased)
+- Denial reasons (up to 4)
+- Automated underwriting system (AUS) used and result
+
+4. ACTION TAKEN CODES
+-----------------------
+1 — Loan originated
+2 — Application approved but not accepted
+3 — Application denied
+4 — Application withdrawn by applicant
+5 — File closed for incompleteness
+6 — Purchased loan
+7 — Preapproval request denied
+8 — Preapproval request approved but not accepted
+
+5. DENIAL REASONS
+-------------------
+When an application is denied (Action Taken = 3), the institution reports up to 4 reasons:
+1 — Debt-to-income ratio
+2 — Employment history
+3 — Credit history
+4 — Collateral
+5 — Insufficient cash (down payment, closing costs)
+6 — Unverifiable information
+7 — Credit application incomplete
+8 — Mortgage insurance denied
+9 — Other
+10 — Not applicable
+
+6. REPORTING AND DISCLOSURE
+------------------------------
+
+Annual Reporting:
+- Institutions submit a Loan Application Register (LAR) to the CFPB by March 1 each year
+- Data covers all applications and loans from the prior calendar year
+- Submitted electronically through the HMDA Platform
+
+Public Disclosure:
+- Modified LAR (with personally identifiable information removed) is made publicly available
+- Available through the CFPB's HMDA data browser and bulk data downloads
+- Community groups, researchers, regulators, and the public can analyze the data
+
+Rate Spread Reporting:
+- Institutions must report the rate spread for originated loans
+- Rate spread = APR minus the Average Prime Offer Rate (APOR) for a comparable transaction
+- A high rate spread (1.5%+ for first lien, 3.5%+ for subordinate lien) indicates a higher-priced mortgage loan
+
+7. FAIR LENDING ANALYSIS
+---------------------------
+HMDA data is used by regulators and the public for fair lending analysis:
+- Comparing denial rates across racial/ethnic groups
+- Analyzing rate spread differences by demographic groups
+- Identifying geographic patterns (redlining)
+- Monitoring trends in lending to underserved communities
+- Evaluating lender performance under the Community Reinvestment Act (CRA)
+
+Regulators use HMDA data to:
+- Screen for potential fair lending violations
+- Prioritize fair lending examinations
+- Support enforcement actions
+
+8. PENALTIES
+--------------
+- Civil money penalties for failure to report: up to $54,789 per day for each violation
+- Inaccurate data: CFPB may require resubmission and impose penalties
+- HMDA data errors may also lead to fair lending investigations
+- Institutions with high error rates may face additional examinations and corrective actions

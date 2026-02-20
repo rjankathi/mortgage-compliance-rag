@@ -1,0 +1,93 @@
+REAL ESTATE SETTLEMENT PROCEDURES ACT (RESPA) SUMMARY
+=======================================================
+
+Source: Consumer Financial Protection Bureau (CFPB)
+Regulation: 12 CFR Part 1024 (Regulation X)
+Originally Enacted: 1974
+Administered by: CFPB (transferred from HUD in 2011)
+
+1. OVERVIEW
+-----------
+RESPA is a federal law that regulates the real estate settlement process. Its primary purposes are:
+- Protecting consumers from unnecessarily high settlement charges
+- Eliminating kickbacks and referral fees that increase costs
+- Reducing the amounts homebuyers must place in escrow accounts
+- Requiring disclosure of settlement costs to consumers
+
+RESPA applies to "federally related mortgage loans" which includes most home purchase loans, refinances, property improvement loans, and equity lines of credit.
+
+2. KEY PROVISIONS
+------------------
+
+Section 6 — Qualified Written Requests (QWR):
+- Borrowers can send a QWR to their loan servicer requesting information or disputing errors
+- Servicers must acknowledge receipt within 5 business days
+- Servicers must respond substantively within 30 business days (may extend to 60 days)
+- During investigation, servicers cannot report negative credit information related to the disputed payment
+- Penalties for failure to respond: actual damages, additional damages up to $2,000, costs and attorney's fees
+
+Section 8 — Prohibition of Kickbacks and Referral Fees:
+- It is a violation for any person to give or accept any fee, kickback, or thing of value for referral of settlement service business
+- This includes referrals for title insurance, legal services, appraisals, pest inspections, etc.
+- Exceptions: payments for goods or services actually performed, affiliated business arrangements with proper disclosure
+- Penalties: up to $10,000 fine and/or up to 1 year imprisonment per violation
+- Affected borrowers can bring private lawsuits for 3x the amount of the kickback
+
+Section 9 — Prohibition of Seller-Required Title Insurance:
+- The seller of a property cannot require the buyer to use a specific title insurance company
+- A buyer who is required to use a particular title company may recover 3x the charges paid
+
+Section 10 — Limits on Escrow Accounts:
+- Lenders can only require a "cushion" of 2 months of escrow payments above the expected annual disbursement
+- At closing, lenders can collect enough to cover accrued escrow items plus the 2-month cushion
+- Servicers must conduct an annual escrow analysis
+- Surplus of $50 or more must be returned to the borrower within 30 days
+- Shortages can be collected over 12 months (borrower's monthly payment increases)
+- Deficiencies of $50 or more: lender may require repayment within 30 days
+
+3. AFFILIATED BUSINESS ARRANGEMENTS (AfBAs)
+---------------------------------------------
+An AfBA exists when a person referring settlement services has an ownership or other beneficial interest in the provider.
+
+AfBAs are legal ONLY if all three conditions are met:
+1. The referring party provides an Affiliated Business Arrangement Disclosure (AfBA Disclosure) at the time of referral
+2. The consumer is NOT required to use the affiliated provider (must be informed of alternatives)
+3. The referring party receives NO payment other than a return on ownership interest (no referral fees disguised as dividends)
+
+The AfBA Disclosure must include:
+- The nature of the relationship between the referring party and the provider
+- Estimated charges for the services
+- A statement that the consumer is not required to use the affiliated provider
+
+4. LOAN SERVICING REQUIREMENTS
+---------------------------------
+
+Transfer of Servicing:
+- The current servicer must provide a Servicing Transfer Notice at least 15 days before the effective date of transfer
+- The new servicer must provide notice within 15 days after the transfer
+- There is a 60-day grace period during which a borrower cannot be charged a late fee if payment is sent to the old servicer
+
+Loss Mitigation Requirements (added by CFPB in 2014):
+- Servicers must acknowledge receipt of a loss mitigation application within 5 business days
+- If a complete application is received more than 37 days before foreclosure sale: servicer must evaluate within 30 days
+- Servicers cannot start foreclosure until the borrower is more than 120 days delinquent ("dual tracking" prohibition)
+- Borrowers have the right to appeal a denial of loan modification
+
+Force-Placed Insurance:
+- Servicers can only charge for force-placed insurance if the borrower has failed to maintain required insurance
+- Must send two notices before placing insurance (at least 45 days before, and a reminder at least 30 days later)
+- Must cancel and refund premiums within 15 days of receiving evidence of existing coverage
+
+5. ENFORCEMENT
+--------------
+RESPA is enforced by:
+- CFPB (primary regulator)
+- State attorneys general
+- Private lawsuits by affected borrowers
+
+Penalties include:
+- Section 8 violations: fine up to $10,000 and/or imprisonment up to 1 year; private action for 3x the kickback amount
+- Section 9 violations: private action for 3x the title insurance charges
+- Section 6 violations: actual damages, additional damages up to $2,000 per violation, class action damages up to $1,000,000
+- Section 10 violations: actual damages from excess escrow charges
+- Pattern or practice violations: CFPB can impose additional penalties up to $1,000,000 per day

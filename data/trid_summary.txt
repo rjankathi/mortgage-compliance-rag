@@ -1,0 +1,97 @@
+TILA-RESPA INTEGRATED DISCLOSURE (TRID) RULE SUMMARY
+=====================================================
+
+Source: Consumer Financial Protection Bureau (CFPB)
+Regulation: 12 CFR Part 1026 (Regulation Z)
+Effective Date: October 3, 2015 (amended 2018)
+
+1. OVERVIEW
+-----------
+The TRID rule combines four existing disclosure forms into two new forms:
+- The Loan Estimate (LE) replaces the Good Faith Estimate (GFE) and the initial Truth-in-Lending (TIL) disclosure.
+- The Closing Disclosure (CD) replaces the HUD-1 Settlement Statement and the final TIL disclosure.
+
+The rule applies to most closed-end consumer mortgage loans. It does NOT apply to:
+- Home equity lines of credit (HELOCs)
+- Reverse mortgages
+- Chattel-dwelling loans (mobile homes not attached to land)
+
+2. LOAN ESTIMATE (LE) REQUIREMENTS
+------------------------------------
+Timing: The lender must provide the Loan Estimate within 3 business days of receiving a loan application.
+
+A loan application is defined as the submission of six pieces of information:
+1. Borrower's name
+2. Borrower's income
+3. Borrower's Social Security number (to obtain a credit report)
+4. Property address
+5. Estimated value of the property
+6. Mortgage loan amount sought
+
+The Loan Estimate must include:
+- Loan terms (loan amount, interest rate, monthly principal & interest)
+- Projected payments (including estimated escrow)
+- Costs at closing (estimated closing costs, cash to close)
+- Loan costs (origination charges, services you can/cannot shop for)
+- Other costs (taxes, government fees, prepaids)
+- Comparisons (APR, total interest percentage)
+- Other considerations (appraisal, assumption, late payment info)
+
+Expiration: The Loan Estimate must be available for acceptance for at least 10 business days.
+
+3. CLOSING DISCLOSURE (CD) REQUIREMENTS
+-----------------------------------------
+Timing: The Closing Disclosure must be provided to the borrower at least 3 business days BEFORE closing (consummation of the loan).
+
+The Closing Disclosure includes:
+- Final loan terms
+- Final projected payments
+- Actual costs at closing
+- Summaries of transactions
+- Loan calculations (total of payments, finance charge, APR, total interest percentage)
+- Contact information for lender, mortgage broker, real estate agents, and settlement agent
+
+4. TOLERANCES AND CHANGED CIRCUMSTANCES
+-----------------------------------------
+Zero Tolerance (0%): These fees cannot increase from the Loan Estimate:
+- Fees paid to the lender (origination charges)
+- Fees paid to an affiliate of the lender
+- Fees for services where the lender does not allow the borrower to shop
+- Transfer taxes
+
+10% Tolerance: The total of these fees cannot increase by more than 10%:
+- Recording fees
+- Fees for services the borrower CAN shop for (if the borrower uses a provider from the lender's written list)
+
+No Tolerance Limit: These fees can change without restriction:
+- Fees for services the borrower shops for independently
+- Prepaid interest, property insurance premiums
+- Escrowed amounts
+
+Changed Circumstances: A revised Loan Estimate may be issued if there is a valid changed circumstance, such as:
+- Changed circumstance affecting settlement charges
+- Changed circumstance affecting eligibility
+- Borrower-requested changes
+- Rate lock expiration
+- New construction delays
+
+5. WAITING PERIODS AND CORRECTIONS
+-------------------------------------
+Three-Day Waiting Period Resets: A new 3-business-day waiting period is required if the Closing Disclosure is corrected to reflect:
+- A change in the APR (increase of more than 1/8 of a percentage point for fixed-rate, 1/4 for adjustable-rate)
+- A change in the loan product
+- The addition of a prepayment penalty
+
+Post-Consummation Corrections:
+- Non-numerical clerical errors: must be corrected within 30 calendar days of closing
+- Tolerance violations: must be cured within 60 calendar days of closing by refunding the excess to the borrower
+
+6. PENALTIES FOR NON-COMPLIANCE
+---------------------------------
+Penalties for TRID violations can include:
+- Actual damages suffered by the borrower
+- Statutory damages up to $4,000 for individual actions
+- Class action damages up to the lesser of $1,000,000 or 1% of the creditor's net worth
+- Court costs and attorney's fees
+- For willful violations: up to $20,000 per day or 1% of assets (RESPA penalties)
+- Regulatory enforcement actions by the CFPB
